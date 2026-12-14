@@ -1,2 +1,3 @@
 Bartul Trnjar
-verzija 1.0
+
+verzija 1111111.0
