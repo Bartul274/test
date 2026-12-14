@@ -1,2 +1,2 @@
 Bartul Trnjar
-verzija 1.0
+verzija 2.0
